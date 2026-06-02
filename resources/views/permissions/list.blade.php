@@ -38,7 +38,7 @@
                                     <a href="{{route('permissions.edit',$permission->id)}}" class="bg-slate-700 hover:bg-slate-600 text-sm rounded-md text-white px-3 py-2">
                                         Edit
                                     </a>
-                                    <a href="{{ route('permissions.destroy', $permission->id) }}"
+                                    <a href="{{route('permissions.destroy', $permission->id)}}"
                                         onclick="event.preventDefault();
                                         if(confirm('Are you sure?')){
                                             document.getElementById('delete-permission-{{ $permission->id }}').submit();
@@ -50,7 +50,7 @@
                                     </a>
 
                                     <form id="delete-permission-{{ $permission->id }}"
-                                        action="{{ route('permissions.destroy', $permission->id) }}"
+                                        action="{{route('permissions.destroy', $permission->id)}}"
                                         method="POST"
                                         class="hidden">
 
